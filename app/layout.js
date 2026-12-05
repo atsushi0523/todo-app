@@ -15,7 +15,7 @@ export const viewport = {
 export default function RootLayout({ children }) {
   return (
     <html lang="ja" className="h-full antialiased">
-      <body className="min-h-full pb-24">{children}</body>
+      <body className="min-h-full pb-44">{children}</body>
     </html>
   );
 }
